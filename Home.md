@@ -1,10 +1,7 @@
 **0-0**
 
-*[HOme]()
-
-# calculator
-## how its work
-## how to use
+*[Concept]()
+[Task]()
 
 
 | add | Subtract | multiplication | division |
