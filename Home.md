@@ -1,7 +1,8 @@
 **0-0**
 
-*[Concept](https://github.com/FidaaOsama00/TechnicalWriting../wiki/Concept)
-[Task]()
+[Concept](https://github.com/FidaaOsama00/TechnicalWriting../wiki/Concept)
+
+[Task](https://github.com/FidaaOsama00/TechnicalWriting../wiki/Task)
 
 
 | add | Subtract | multiplication | division |
