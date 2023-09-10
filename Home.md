@@ -1,6 +1,6 @@
 **0-0**
 
-*[Concept]()
+*[Concept](https://github.com/FidaaOsama00/TechnicalWriting../wiki/Concept)
 [Task]()
 
 
