@@ -1,7 +1,5 @@
 
 
-** Calculator **
-
 
 |concept |[concept](   https://github.com/FidaaOsama00/TechnicalWriting../wiki/Concept    )
 |---|---|
